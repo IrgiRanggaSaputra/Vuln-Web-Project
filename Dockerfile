@@ -1,13 +1,15 @@
 FROM php:8.2-apache
 
-# Buat direktori data database dan repositori uploads
 RUN mkdir -p /var/www/data /var/www/html/uploads
 
-# Salin source code aplikasi ke web root Apache
 COPY app/ /var/www/html/
+COPY entrypoint.sh /usr/local/bin/entrypoint.sh
 
-# Atur kepemilikan dan hak akses berkas agar dapat ditulis oleh Apache (www-data)
-RUN chown -R www-data:www-data /var/www/data /var/www/html && \
+# Pastikan permission eksekusi dan bersihkan CRLF windows
+RUN sed -i 's/\r$//' /usr/local/bin/entrypoint.sh && \
+    chmod +x /usr/local/bin/entrypoint.sh && \
+    chown -R www-data:www-data /var/www/data /var/www/html && \
     chmod -R 777 /var/www/data /var/www/html/uploads
 
-EXPOSE 80
+ENTRYPOINT ["/usr/local/bin/entrypoint.sh"]
+CMD ["apache2-foreground"]
