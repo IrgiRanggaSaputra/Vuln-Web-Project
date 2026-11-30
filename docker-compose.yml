@@ -1,0 +1,10 @@
+services:
+  dilapok:
+    build: .
+    container_name: dilapok-lab
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    volumes:
+      - ./app/data:/var/www/data
+      - ./app/uploads:/var/www/html/uploads

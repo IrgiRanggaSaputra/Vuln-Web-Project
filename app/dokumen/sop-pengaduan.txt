@@ -1,0 +1,9 @@
+STANDAR OPERASIONAL PROSEDUR (SOP)
+PENGELOLAAN PENGADUAN DAN ASPIRASI WARGA
+KOTA NUSANTARA TAHUN 2026
+
+1. Registrasi Laporan melalui Portal DILAPOK (laporan.php).
+2. Verifikasi identitas dan materi pengaduan oleh Petugas Administrasi.
+3. Disposisi ke bidang teknis paling lambat 1x24 jam kerja.
+4. Tindak lanjut lapangan dan penyelesaian keluhan maksimal 3x24 jam kerja.
+5. Pemberitahuan status penyelesaian kepada pelapor melalui sistem.

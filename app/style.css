@@ -1,0 +1,1134 @@
+/* ==========================================================================
+   PORTAL RESMI DINAS LAYANAN PUBLIK KOTA NUSANTARA (DILAPOK)
+   Design System: Premium Indonesian Government Portal
+   ========================================================================== */
+
+:root {
+  --gov-navy-deep: #051a30;
+  --gov-navy: #0b345f;
+  --gov-navy-light: #124d8b;
+  --gov-blue-subtle: #e8f1fb;
+  --gov-gold: #c59b27;
+  --gov-gold-light: #fdf6e2;
+  --gov-gold-hover: #b08719;
+  --gov-red: #c02626;
+  --gov-green: #0d824d;
+  --gov-green-bg: #dcfce7;
+  
+  --bg-page: #f6f8fb;
+  --bg-card: #ffffff;
+  --bg-subtle: #f1f5f9;
+  
+  --text-heading: #0f172a;
+  --text-body: #334155;
+  --text-muted: #64748b;
+  --text-light: #94a3b8;
+  
+  --border-card: #e2e8f0;
+  --border-focus: #124d8b;
+  
+  --shadow-sm: 0 1px 2px 0 rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.07), 0 2px 4px -2px rgba(15, 23, 42, 0.05);
+  --shadow-lg: 0 10px 25px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.04);
+  --shadow-glow: 0 0 0 3px rgba(18, 77, 139, 0.18);
+  
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-body);
+  line-height: 1.6;
+  font-size: 14.5px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==========================================================================
+   TOP BAR & STRIPE
+   ========================================================================== */
+.gov-top-stripe {
+  height: 4px;
+  background: linear-gradient(90deg, #c02626 0%, #c02626 50%, #ffffff 50%, #ffffff 100%);
+}
+
+.gov-top-bar {
+  background-color: var(--gov-navy-deep);
+  color: #94a3b8;
+  font-size: 12px;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.gov-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.top-bar-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.top-bar-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.top-badge-portal {
+  background: rgba(197, 155, 39, 0.2);
+  color: #f1c964;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.top-bar-contacts {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.top-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #cbd5e1;
+}
+
+.top-contact-item strong {
+  color: #ffffff;
+}
+
+/* Ticker Pengumuman Berjalan */
+.gov-ticker-bar {
+  background-color: #082647;
+  color: #e2e8f0;
+  font-size: 12.5px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.ticker-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ticker-label {
+  background: var(--gov-gold);
+  color: #051a30;
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 3px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+.ticker-content {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: #cbd5e1;
+}
+
+/* ==========================================================================
+   HEADER UTAMA
+   ========================================================================== */
+.gov-header {
+  background: #ffffff;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border-card);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.brand-emblem {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+}
+
+.brand-headings {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-hierarchy {
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--gov-gold);
+  margin-bottom: 2px;
+}
+
+.brand-main-title {
+  font-size: 21px;
+  font-weight: 800;
+  color: var(--gov-navy-deep);
+  letter-spacing: -0.4px;
+  line-height: 1.25;
+}
+
+.brand-desc {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin-top: 3px;
+}
+
+.header-action-cards {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.header-iso-box {
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.header-iso-box strong {
+  font-size: 12px;
+  color: var(--gov-navy);
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+.header-iso-box span {
+  font-size: 11px;
+  color: var(--gov-green);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   NAVIGASI UTAMA
+   ========================================================================== */
+.gov-navbar {
+  background: linear-gradient(135deg, var(--gov-navy-deep) 0%, var(--gov-navy) 100%);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(5, 26, 48, 0.2);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 48px;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.nav-menu::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-menu li {
+  flex-shrink: 0;
+}
+
+.nav-menu li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #e2e8f0;
+  text-decoration: none;
+  padding: 14px 11px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s ease;
+  line-height: 1;
+}
+
+.nav-menu li a:hover,
+.nav-menu li a.active {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border-bottom-color: var(--gov-gold);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.user-profile-pill {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 5px 12px;
+  border-radius: 20px;
+  color: #ffffff;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  transition: background 0.2s;
+  white-space: nowrap;
+  flex-shrink: 0;
+  height: 32px;
+}
+
+.user-profile-pill:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.role-tag-mini {
+  background: var(--gov-gold);
+  color: #051a30;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 10px;
+  text-transform: uppercase;
+}
+
+.btn-auth-login {
+  background: linear-gradient(135deg, var(--gov-gold) 0%, #d8aa2b 100%);
+  color: #051a30;
+  padding: 0 14px;
+  border-radius: var(--radius-sm);
+  font-size: 12.5px;
+  font-weight: 800;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  height: 33px;
+  box-sizing: border-box;
+  line-height: 33px;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.18);
+}
+
+.btn-auth-login:hover {
+  background: #deb135;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+.btn-auth-logout {
+  background: rgba(192, 38, 38, 0.25);
+  border: 1px solid rgba(192, 38, 38, 0.5);
+  color: #fecaca;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.15s;
+  white-space: nowrap;
+  flex-shrink: 0;
+  height: 33px;
+  display: inline-flex;
+  align-items: center;
+  line-height: 33px;
+}
+  font-weight: 600;
+  transition: all 0.15s;
+}
+
+.btn-auth-logout:hover {
+  background: rgba(192, 38, 38, 0.45);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   MAIN CONTENT
+   ========================================================================== */
+main.gov-main {
+  max-width: 1180px;
+  margin: 30px auto 50px auto;
+  padding: 0 24px;
+  width: 100%;
+  flex: 1;
+}
+
+/* Breadcrumbs */
+.gov-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 22px;
+}
+
+.gov-breadcrumb a {
+  color: var(--gov-navy);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.gov-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   HERO SECTION & STATISTIK RESMI
+   ========================================================================== */
+.hero-wrapper {
+  background: linear-gradient(135deg, #061e38 0%, #0d3866 60%, #154c87 100%);
+  border-radius: var(--radius-md);
+  color: #ffffff;
+  padding: 40px 44px;
+  margin-bottom: 32px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.hero-wrapper::after {
+  content: "";
+  position: absolute;
+  right: -50px;
+  bottom: -60px;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(197, 155, 39, 0.18) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(197, 155, 39, 0.15);
+  border: 1px solid rgba(197, 155, 39, 0.35);
+  color: #f7d377;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.hero-title {
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 12px;
+  letter-spacing: -0.4px;
+}
+
+.hero-subtitle {
+  font-size: 15px;
+  color: #cbd5e1;
+  max-width: 760px;
+  line-height: 1.6;
+  margin-bottom: 26px;
+}
+
+.hero-search-box {
+  display: flex;
+  gap: 10px;
+  max-width: 700px;
+}
+
+.hero-search-input {
+  flex: 1;
+  padding: 14px 20px;
+  font-size: 14.5px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+  color: var(--text-heading);
+  outline: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.hero-search-input:focus {
+  border-color: var(--gov-gold);
+  box-shadow: 0 0 0 3px rgba(197, 155, 39, 0.35);
+}
+
+.btn-hero-search {
+  background: linear-gradient(135deg, var(--gov-gold) 0%, #dbad2f 100%);
+  color: #051a30;
+  border: 0;
+  padding: 14px 26px;
+  font-size: 14.5px;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(197, 155, 39, 0.25);
+}
+
+.btn-hero-search:hover {
+  background: #e5b736;
+  transform: translateY(-1px);
+}
+
+/* Statistik Counter Strip */
+.stats-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+@media (max-width: 860px) {
+  .stats-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.stat-card {
+  background: #ffffff;
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stat-icon-blue { background: #e0f2fe; color: #0284c7; }
+.stat-icon-gold { background: #fef3c7; color: #d97706; }
+.stat-icon-green { background: #dcfce7; color: #16a34a; }
+.stat-icon-purple { background: #f3e8ff; color: #9333ea; }
+
+.stat-number {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--gov-navy-deep);
+  line-height: 1.2;
+}
+
+.stat-title {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   LAYANAN UNGGULAN (PORTAL QUICK ACCESS)
+   ========================================================================== */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-bottom: 32px;
+}
+
+.service-tile {
+  background: #ffffff;
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-tile:hover {
+  border-color: var(--gov-navy-light);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.service-tile::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--gov-navy);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.service-tile:hover::before {
+  opacity: 1;
+}
+
+.service-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background: var(--gov-blue-subtle);
+  color: var(--gov-navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.service-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--gov-navy-deep);
+  margin-bottom: 6px;
+}
+
+.service-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 12px;
+  flex: 1;
+}
+
+.service-cta {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--gov-navy);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ==========================================================================
+   CARDS & SECTIONS
+   ========================================================================== */
+.page-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  padding: 30px 34px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 28px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-card);
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--gov-navy-deep);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-subtitle {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* Grid Warta Berita */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 22px;
+}
+
+.news-card {
+  background: #ffffff;
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: var(--shadow-sm);
+}
+
+.news-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: #cbd5e1;
+}
+
+.news-header-meta {
+  padding: 16px 20px 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.news-badge {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--gov-navy);
+  background: var(--gov-blue-subtle);
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.news-date {
+  font-size: 11.5px;
+  color: var(--text-light);
+}
+
+.news-card-body {
+  padding: 12px 20px 20px 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.news-title {
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--gov-navy-deep);
+  margin-bottom: 8px;
+  line-height: 1.35;
+}
+
+.news-snippet {
+  font-size: 13.5px;
+  color: var(--text-body);
+  line-height: 1.55;
+  flex: 1;
+}
+
+/* Sambutan Kepala Dinas */
+.sambutan-card {
+  background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%);
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  padding: 26px 30px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+@media (max-width: 768px) {
+  .sambutan-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.sambutan-avatar-box {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gov-navy) 0%, var(--gov-navy-deep) 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 3px solid var(--gov-gold);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.sambutan-text h4 {
+  font-size: 16.5px;
+  font-weight: 800;
+  color: var(--gov-navy-deep);
+  margin-bottom: 4px;
+}
+
+.sambutan-text .kadin-title {
+  font-size: 12.5px;
+  color: var(--gov-gold-hover);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.sambutan-text p {
+  font-size: 13.5px;
+  color: #475569;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+/* ==========================================================================
+   FORMS & CONTROLS
+   ========================================================================== */
+.gov-form-group {
+  margin-bottom: 18px;
+}
+
+.gov-label {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-heading);
+  margin-bottom: 7px;
+}
+
+.gov-input,
+.gov-textarea,
+.gov-select {
+  width: 100%;
+  padding: 11px 15px;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  color: var(--text-heading);
+  background-color: #ffffff;
+  transition: all 0.15s ease;
+}
+
+.gov-input:focus,
+.gov-textarea:focus,
+.gov-select:focus {
+  border-color: var(--border-focus);
+  outline: none;
+  box-shadow: var(--shadow-glow);
+}
+
+.gov-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.gov-btn-primary {
+  background: linear-gradient(135deg, var(--gov-navy) 0%, var(--gov-navy-deep) 100%);
+  color: #ffffff;
+  border: 0;
+  padding: 11px 24px;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(11, 52, 95, 0.25);
+}
+
+.gov-btn-primary:hover {
+  background: linear-gradient(135deg, var(--gov-navy-light) 0%, var(--gov-navy) 100%);
+  transform: translateY(-1px);
+}
+
+.gov-btn-secondary {
+  background: #ffffff;
+  color: var(--gov-navy);
+  border: 1px solid #cbd5e1;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: all 0.15s;
+}
+
+.gov-btn-secondary:hover {
+  background: #f8fafc;
+  border-color: var(--gov-navy);
+}
+
+/* ==========================================================================
+   ALERTS & DEBUG BOX
+   ========================================================================== */
+.gov-alert {
+  padding: 14px 18px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.5;
+}
+
+.gov-alert-info {
+  background-color: #f0f9ff;
+  border-left: 4px solid #0284c7;
+  color: #0369a1;
+}
+
+.gov-alert-danger {
+  background-color: #fef2f2;
+  border-left: 4px solid #dc2626;
+  color: #991b1b;
+}
+
+.gov-alert-success {
+  background-color: #f0fdf4;
+  border-left: 4px solid #16a34a;
+  color: #166534;
+}
+
+.gov-alert-warning {
+  background-color: #fffbeb;
+  border-left: 4px solid #d97706;
+  color: #92400e;
+}
+
+/* Debug Box untuk bahan pengajaran error-based SQLi */
+.error-debug-box {
+  background-color: #0f172a;
+  color: #f87171;
+  padding: 16px 20px;
+  border-radius: var(--radius-sm);
+  border-left: 4px solid #ef4444;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 13px;
+  margin-top: 18px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   TABLES & GUESTBOOK
+   ========================================================================== */
+.gov-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  background: #ffffff;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-card);
+}
+
+.gov-table th {
+  background-color: #f8fafc;
+  color: var(--gov-navy-deep);
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 14px 18px;
+  border-bottom: 2px solid #cbd5e1;
+  text-align: left;
+}
+
+.gov-table td {
+  padding: 13px 18px;
+  border-bottom: 1px solid var(--border-card);
+  font-size: 13.5px;
+  color: var(--text-body);
+}
+
+.gov-table tr:hover td {
+  background-color: #f8fafc;
+}
+
+.role-pill {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.role-admin {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.role-warga {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.guestbook-item {
+  border-left: 3px solid var(--gov-gold);
+  background: #ffffff;
+  border: 1px solid var(--border-card);
+  border-left: 4px solid var(--gov-gold);
+  padding: 16px 20px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.guestbook-author {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--gov-navy-deep);
+  margin-bottom: 4px;
+}
+
+.guestbook-msg {
+  font-size: 14px;
+  color: #334155;
+  line-height: 1.55;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.gov-footer {
+  background-color: var(--gov-navy-deep);
+  color: #94a3b8;
+  margin-top: auto;
+  font-size: 13.5px;
+  border-top: 4px solid var(--gov-gold);
+}
+
+.footer-top {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 44px 24px;
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1fr;
+  gap: 40px;
+}
+
+@media (max-width: 860px) {
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+.footer-col h3 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  letter-spacing: 0.3px;
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.footer-col h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 32px;
+  height: 2px;
+  background: var(--gov-gold);
+}
+
+.footer-col p {
+  line-height: 1.65;
+  font-size: 13px;
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.15s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+.footer-bottom {
+  background-color: #031120;
+  padding: 18px 24px;
+  font-size: 12.5px;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}

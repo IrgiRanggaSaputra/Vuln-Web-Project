@@ -1,0 +1,13 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local database (akan digenerate otomatis saat container dijalankan)
+app/data/*.db
+
+# Berkas upload pengujian (folder tetap dipertahankan via .gitkeep)
+app/uploads/*
+!app/uploads/.gitkeep
+!app/data/.gitkeep
